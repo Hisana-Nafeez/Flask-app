@@ -2,7 +2,7 @@ from flask import Flask
 from flask import jsonify
 from flask import render_template, url_for, request
 
-app = Flask(__name__)
+app = Flask(__name__, template_Pfolder ='.')
 
 @app.route("/home")
 def home(): 
@@ -38,3 +38,4 @@ def login():
 
   return render_template("login.html")      
 app.run()
+
